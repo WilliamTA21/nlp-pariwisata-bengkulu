@@ -1,0 +1,11 @@
+# Exclude n8n workflow (karena masih dev)
+*.json
+
+# Exclude file environment (RAHASIA!)
+.env
+
+# Exclude folder build/sampah OS
+/bin
+/dist
+.DS_Store
+Thumbs.db
